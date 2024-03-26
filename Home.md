@@ -2,9 +2,6 @@
 
 ...
 
-# Development notes
-
-...
 
 # Todo
 
